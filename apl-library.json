@@ -1,0 +1,20 @@
+{
+  "name": "desert",
+  "package": "desert",
+  "version": "1.0.0",
+  "title": "مكتبة desert — مكتبة desert للغة APL للغة APL",
+  "description": "مكتبة desert للغة APL. كلمات عربية للغة APL تلف حزمة desert.",
+  "entry": "desert_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "desert"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "desert"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-desert"
+}
