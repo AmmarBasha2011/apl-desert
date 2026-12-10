@@ -3,7 +3,7 @@
  "package": "desert",
  "version": "1.0.0",
  "title": "مكتبة desert للغة APL",
- "description": "مكتبة desert للغة APL. كلمات عربية للغة APL تلف حزمة desert.",
+ "description": "فكّ تسلسل البيانات إلى كائنات بأسماء عربية: المخططات وحقولها.",
  "entry": "desert_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
